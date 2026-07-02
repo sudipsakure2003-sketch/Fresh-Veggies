@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fresh Vegetables</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!--############### Bootstrap CSS############### -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- ################Internal CSS ###############-->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .main {
+            background: url("https://images.unsplash.com/photo-1542838132-92c53300491e") center/cover;
+            height: 350px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .main h1 {
+            background-color: rgba(0,0,0,0.6);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .card img {
+            height: 300px;
+            object-fit: cover;
+        }
+
+        footer {
+            background-color: #198754;
+            color: white;
+            padding: 20px 0;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+        .card:hover{
+            transform: scale(1.05);
+            transition:transform 0.3s ease;
+             transform: translateY(-20px);
+        }
+    </style>
+</head>
+<body>
+
+<!--#################Navbar############### -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+        <a class="navbar-brand" href="#">Fresh Veggies</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Vegetables</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!--################ main Section################# -->
+<div class="main">
+    <h1>Fresh & Organic Vegetables</h1>
+</div>
+
+<!--########## Vegetables Section############## -->
+<div class="container my-5">
+    <h2 class="text-center mb-4">Our Fresh Vegetables</h2>
+
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="https://ezykolhapur.com/wp-content/uploads/2024/02/VGTBL023.jpg" class="card-img-top" alt="Apple">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Apple</h5>
+                    <p class="card-text">Fresh Green Peas directly from farms.</p>
+                      <p class="text-primary fw-bold fs-5">₹40 / kg</p>
+                    <button class="btn btn-success">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1582515073490-39981397c445" class="card-img-top" alt="Carrot">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Carrot</h5>
+                    <p class="card-text">Healthy and organic carrots.</p>
+                      <p class="text-primary fw-bold fs-5">₹60 / kg</p>
+                    <button class="btn btn-success">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+
+         <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP._MU3G7nSWphKoO5CobmgngHaGC?pid=Api&h=220&P=0" class="card-img-top" alt="Carrot">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Cabbage</h5>
+                    <p class="card-text">Healthy and organic Cabbage.</p>
+                      <p class="text-primary fw-bold fs-5">₹40 / kg</p>
+                    <button class="btn btn-success">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="https://www.shutterstock.com/image-photo/highquality-png-cauliflower-isolated-on-260nw-2552721063.jpg" class="card-img-top" alt="Carrot">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Cauliflower</h5>
+                    <p class="card-text">Healthy and organic Cauliflower.</p>
+                     <p class="text-primary fw-bold fs-5">₹80 / kg</p>
+                    <button class="btn btn-success">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+
+         <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="https://cdn.pixabay.com/photo/2020/04/29/12/35/ginger-5108742_1280.jpg" class="card-img-top" alt="Carrot">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Ginger</h5>
+                    <p class="card-text">Healthy and organic Ginger.</p>
+                    <p class="text-primary fw-bold fs-5">₹80 / kg</p>
+                    <button class="btn btn-success">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="https://images.pexels.com/photos/1327838/pexels-photo-1327838.jpeg?cs=srgb&dl=pexels-julia-nagy-568948-1327838.jpg&fm=jpg" class="card-img-top" alt="Carrot">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Tomato</h5>
+                    <p class="card-text">Healthy and organic Tomato.</p>
+                    <p class="text-primary fw-bold fs-5">₹50 / kg</p>
+                    <button class="btn btn-success">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="https://m.media-amazon.com/images/I/41uWBT2Hw-L._AC_UF1000,1000_QL80_.jpg" class="card-img-top" alt="Carrot">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Onion</h5>
+                    <p class="card-text">Healthy and organic Onion.</p>
+                    <p class="text-primary fw-bold fs-5">25 / kg</p>
+                    <button class="btn btn-success">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="https://t4.ftcdn.net/jpg/02/87/25/37/360_F_287253716_I1seSRet5pt8YGBRRcTbPPV1WesM00n9.jpg" class="card-img-top" alt="Carrot">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Capsicum</h5>
+                    <p class="card-text">Healthy and organic Capsicum.</p>
+                    <p class="text-primary fw-bold fs-5">200 / kg</p>
+                    <button class="btn btn-success">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="https://cdn.mos.cms.futurecdn.net/iC7HBvohbJqExqvbKcV3pP.jpg" class="card-img-top" alt="Broccoli">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Potato</h5>
+                    <p class="card-text">fresh Potato.</p>
+                      <p class="text-primary fw-bold fs-5">₹30 / kg</p>
+                    <button class="btn btn-success">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+ <!-- Footer -->
+<footer>
+    <div class="container text-center">
+        <p>&copy; 2026 Fresh Veggies | All Rights Reserved</p>
+        <p>
+            <a href="#">Privacy Policy</a> |
+            <a href="#">Terms</a> |
+            <a href="#">Contact</a>
+        </p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
